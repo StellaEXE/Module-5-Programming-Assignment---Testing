@@ -1,0 +1,3 @@
+To start, the first test results confirm that the outputs are correct, so everything passed.
+If the test has failed, the output would have shown an error instead of a successful output.
+By executing the code via the command line, it can successfully show the code has one success and one failure.
